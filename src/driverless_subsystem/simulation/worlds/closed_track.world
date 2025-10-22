@@ -1,0 +1,183 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="closed_track">
+    
+    <!-- Lighting -->
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- Ground Plane -->
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>50 50</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>50 50</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Grey</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Closed Track -->
+    <model name="closed_track">
+      <static>true</static>
+      
+      <!-- Blue Cones (Left side) -->
+      <include>
+        <name>blue_cone_1</name>
+        <pose>5 2 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>blue_cone_2</name>
+        <pose>8 2 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>blue_cone_3</name>
+        <pose>11 2 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>blue_cone_4</name>
+        <pose>14 1 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>blue_cone_5</name>
+        <pose>15 -1 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>blue_cone_6</name>
+        <pose>14 -3 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>blue_cone_7</name>
+        <pose>11 -4 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>blue_cone_8</name>
+        <pose>8 -4 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>blue_cone_9</name>
+        <pose>5 -4 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>blue_cone_10</name>
+        <pose>2 -3 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>blue_cone_11</name>
+        <pose>1 -1 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>blue_cone_12</name>
+        <pose>2 1 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+
+      <!-- Yellow Cones (Right side) -->
+      <include>
+        <name>yellow_cone_1</name>
+        <pose>5 -2 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>yellow_cone_2</name>
+        <pose>8 -2 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>yellow_cone_3</name>
+        <pose>11 -2 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>yellow_cone_4</name>
+        <pose>14 -1 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>yellow_cone_5</name>
+        <pose>15 1 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>yellow_cone_6</name>
+        <pose>14 3 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>yellow_cone_7</name>
+        <pose>11 4 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>yellow_cone_8</name>
+        <pose>8 4 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>yellow_cone_9</name>
+        <pose>5 4 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>yellow_cone_10</name>
+        <pose>2 3 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>yellow_cone_11</name>
+        <pose>1 1 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+      <include>
+        <name>yellow_cone_12</name>
+        <pose>2 -1 0 0 0 0</pose>
+        <uri>model://traffic_cone</uri>
+      </include>
+    </model>
+
+    <!-- Physics -->
+    <physics name="physics" type="ode">
+      <max_step_size>0.01</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+      <real_time_update_rate>100</real_time_update_rate>
+    </physics>
+
+    <!-- GUI -->
+    <gui fullscreen="0">
+      <camera name="user_camera">
+        <pose>10 10 10 0 0.5 -2.5</pose>
+        <view_controller>orbit</view_controller>
+      </camera>
+    </gui>
+  </world>
+</sdf>

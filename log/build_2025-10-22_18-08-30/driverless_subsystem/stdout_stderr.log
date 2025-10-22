@@ -1,0 +1,30 @@
+running egg_info
+writing ../../build/driverless_subsystem/driverless_subsystem.egg-info/PKG-INFO
+writing dependency_links to ../../build/driverless_subsystem/driverless_subsystem.egg-info/dependency_links.txt
+writing entry points to ../../build/driverless_subsystem/driverless_subsystem.egg-info/entry_points.txt
+writing requirements to ../../build/driverless_subsystem/driverless_subsystem.egg-info/requires.txt
+writing top-level names to ../../build/driverless_subsystem/driverless_subsystem.egg-info/top_level.txt
+reading manifest file '../../build/driverless_subsystem/driverless_subsystem.egg-info/SOURCES.txt'
+writing manifest file '../../build/driverless_subsystem/driverless_subsystem.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/malith/driverless_ws/build/driverless_subsystem/build
+creating /home/malith/driverless_ws/build/driverless_subsystem/build/lib
+creating /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem
+copying driverless_subsystem/pure_pursuit_controller.py -> /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem
+copying driverless_subsystem/cone_detector.py -> /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem
+copying driverless_subsystem/midline_planner.py -> /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem
+copying driverless_subsystem/__init__.py -> /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem
+running install
+running install_lib
+creating /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem
+copying /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem/pure_pursuit_controller.py -> /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem
+copying /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem/cone_detector.py -> /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem
+copying /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem/midline_planner.py -> /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem
+copying /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem/__init__.py -> /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem
+byte-compiling /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem/pure_pursuit_controller.py to pure_pursuit_controller.cpython-312.pyc
+byte-compiling /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem/cone_detector.py to cone_detector.cpython-312.pyc
+byte-compiling /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem/midline_planner.py to midline_planner.cpython-312.pyc
+byte-compiling /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem/__init__.py to __init__.cpython-312.pyc
+running install_data
+error: can't copy 'resource/driverless_subsystem': doesn't exist or not a regular file

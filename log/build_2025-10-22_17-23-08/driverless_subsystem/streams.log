@@ -1,0 +1,19 @@
+[1.048s] Invoking command in '/home/malith/driverless_ws/src/driverless_subsystem': PYTHONPATH=/home/malith/driverless_ws/build/driverless_subsystem/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/driverless_subsystem build --build-base /home/malith/driverless_ws/build/driverless_subsystem/build install --record /home/malith/driverless_ws/build/driverless_subsystem/install.log --single-version-externally-managed install_data
+[1.314s] running egg_info
+[1.315s] creating ../../build/driverless_subsystem/driverless_subsystem.egg-info
+[1.333s] writing ../../build/driverless_subsystem/driverless_subsystem.egg-info/PKG-INFO
+[1.333s] writing dependency_links to ../../build/driverless_subsystem/driverless_subsystem.egg-info/dependency_links.txt
+[1.334s] writing entry points to ../../build/driverless_subsystem/driverless_subsystem.egg-info/entry_points.txt
+[1.334s] writing requirements to ../../build/driverless_subsystem/driverless_subsystem.egg-info/requires.txt
+[1.334s] writing top-level names to ../../build/driverless_subsystem/driverless_subsystem.egg-info/top_level.txt
+[1.334s] writing manifest file '../../build/driverless_subsystem/driverless_subsystem.egg-info/SOURCES.txt'
+[1.353s] reading manifest file '../../build/driverless_subsystem/driverless_subsystem.egg-info/SOURCES.txt'
+[1.354s] writing manifest file '../../build/driverless_subsystem/driverless_subsystem.egg-info/SOURCES.txt'
+[1.354s] running build
+[1.355s] running install
+[1.363s] running install_data
+[1.363s] creating /home/malith/driverless_ws/install/driverless_subsystem/share/ament_index
+[1.364s] creating /home/malith/driverless_ws/install/driverless_subsystem/share/ament_index/resource_index
+[1.364s] creating /home/malith/driverless_ws/install/driverless_subsystem/share/ament_index/resource_index/packages
+[1.364s] error: can't copy 'resource/driverless_subsystem': doesn't exist or not a regular file
+[1.391s] Invoked command in '/home/malith/driverless_ws/src/driverless_subsystem' returned '1': PYTHONPATH=/home/malith/driverless_ws/build/driverless_subsystem/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/driverless_subsystem build --build-base /home/malith/driverless_ws/build/driverless_subsystem/build install --record /home/malith/driverless_ws/build/driverless_subsystem/install.log --single-version-externally-managed install_data

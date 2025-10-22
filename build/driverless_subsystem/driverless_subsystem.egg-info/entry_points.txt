@@ -1,0 +1,4 @@
+[console_scripts]
+cone_detector = driverless_subsystem.cone_detector:main
+midline_planner = driverless_subsystem.midline_planner:main
+pure_pursuit_controller = driverless_subsystem.pure_pursuit_controller:main

@@ -1,0 +1,32 @@
+[0.773s] Invoking command in '/home/malith/driverless_ws/src/driverless_subsystem': PS1=(driverless_venv) PYTHONPATH=/home/malith/driverless_ws/build/driverless_subsystem/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(driverless_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/driverless_subsystem build --build-base /home/malith/driverless_ws/build/driverless_subsystem/build install --record /home/malith/driverless_ws/build/driverless_subsystem/install.log --single-version-externally-managed install_data
+[0.946s] running egg_info
+[0.961s] writing ../../build/driverless_subsystem/driverless_subsystem.egg-info/PKG-INFO
+[0.963s] writing dependency_links to ../../build/driverless_subsystem/driverless_subsystem.egg-info/dependency_links.txt
+[0.964s] writing entry points to ../../build/driverless_subsystem/driverless_subsystem.egg-info/entry_points.txt
+[0.964s] writing requirements to ../../build/driverless_subsystem/driverless_subsystem.egg-info/requires.txt
+[0.964s] writing top-level names to ../../build/driverless_subsystem/driverless_subsystem.egg-info/top_level.txt
+[0.988s] reading manifest file '../../build/driverless_subsystem/driverless_subsystem.egg-info/SOURCES.txt'
+[0.989s] writing manifest file '../../build/driverless_subsystem/driverless_subsystem.egg-info/SOURCES.txt'
+[0.989s] running build
+[0.989s] running build_py
+[0.989s] creating /home/malith/driverless_ws/build/driverless_subsystem/build
+[0.989s] creating /home/malith/driverless_ws/build/driverless_subsystem/build/lib
+[0.989s] creating /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem
+[0.989s] copying driverless_subsystem/pure_pursuit_controller.py -> /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem
+[0.990s] copying driverless_subsystem/cone_detector.py -> /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem
+[0.990s] copying driverless_subsystem/midline_planner.py -> /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem
+[0.990s] copying driverless_subsystem/__init__.py -> /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem
+[0.990s] running install
+[0.994s] running install_lib
+[1.008s] creating /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem
+[1.008s] copying /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem/pure_pursuit_controller.py -> /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem
+[1.008s] copying /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem/cone_detector.py -> /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem
+[1.008s] copying /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem/midline_planner.py -> /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem
+[1.008s] copying /home/malith/driverless_ws/build/driverless_subsystem/build/lib/driverless_subsystem/__init__.py -> /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem
+[1.009s] byte-compiling /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem/pure_pursuit_controller.py to pure_pursuit_controller.cpython-312.pyc
+[1.009s] byte-compiling /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem/cone_detector.py to cone_detector.cpython-312.pyc
+[1.010s] byte-compiling /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem/midline_planner.py to midline_planner.cpython-312.pyc
+[1.011s] byte-compiling /home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages/driverless_subsystem/__init__.py to __init__.cpython-312.pyc
+[1.011s] running install_data
+[1.013s] error: can't copy 'resource/driverless_subsystem': doesn't exist or not a regular file
+[1.026s] Invoked command in '/home/malith/driverless_ws/src/driverless_subsystem' returned '1': PS1=(driverless_venv) PYTHONPATH=/home/malith/driverless_ws/build/driverless_subsystem/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/malith/driverless_ws/install/driverless_subsystem/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(driverless_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/driverless_subsystem build --build-base /home/malith/driverless_ws/build/driverless_subsystem/build install --record /home/malith/driverless_ws/build/driverless_subsystem/install.log --single-version-externally-managed install_data
